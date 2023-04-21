@@ -1,0 +1,1 @@
+To roughly know how the interface should look like, some sketches are made to visualize the general idea.
