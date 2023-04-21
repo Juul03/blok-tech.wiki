@@ -1,5 +1,7 @@
 Progressive enhancement is a way that a developer can make an application work despite the use of CSS or Javascript. The advantage of this method is that applications can still run and function, even when there is a server error on these files or when people use some kind of older browser that doesn't support the use of such files.
 
+Definition written by me: A progressive enhanced application functions with html code only. The css adds extras to the user experience en the javascript adds even more to this experience. Removing one of this additions doesn't affect the original opperation of the application.
+
 ## Examples
 ### Pinterest
 To see how, or if, progressive enhancement is used in existing applications, I did some research on Pinterest. With the Web Developer extension, I disabled javascript, and this is what happened: Immediately after disabling JavaScript, I got the notification that Pinterest is not working without Java. Such a shame...
