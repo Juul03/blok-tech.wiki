@@ -22,7 +22,7 @@ The registration fields give feedback to the user when filled in incorrectly
 ![amazon-standaard](https://user-images.githubusercontent.com/118166691/233642627-27ded321-7369-4e83-b9be-f7a44b87a0b6.png)
 
 #### Amazon without Javascript
-The registration fields don't give feedback individually anymore, but it is provided at the top of the form
+The registration fields don't give feedback on the individual inputs anymore, but it is provided at the top of the form
 ![amazon-java](https://user-images.githubusercontent.com/118166691/233642806-c49052b6-c1b2-480b-ae4a-9ad8ac5a39c6.png)
 
 #### Amazon without CSS
