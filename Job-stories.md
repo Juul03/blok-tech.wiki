@@ -7,5 +7,5 @@ The main interactions lead to job stories. Those job stories write about the con
 4. When I am selling my plant, I want to inform the new owner about the plant, So I can advise and trust that the plant is in a good place. (Upload form with detailed info)
 5. When I am selling my plant, I want to have them organized in one spot, So I can find them back easily. (Account + Upload)
 
-Chosen job story and feature
+## Chosen job story and feature
 The most important part of this application is uploading and matching plants. Matching is actually a little less important, because you can't match, if there are no plants uploaded! This made me choose to elaborate the upload function, whereby plant sellers can fill in all the information of their plant and upload it to Plant Parents feed.
