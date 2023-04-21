@@ -8,3 +8,6 @@
 * 💼 [Job stories](https://github.com/Juul03/blok-tech/wiki/Job-stories)
 * 📝 [Requirements](https://github.com/Juul03/blok-tech/wiki/Requirements)
 * 🎨 [Interface lo-fi](https://github.com/Juul03/blok-tech/wiki/Interface-lo-fi)
+
+## Front-end client-side
+* 📈 [Progressive enhancement](https://github.com/Juul03/blok-tech/wiki/Progressive-enhancement)
