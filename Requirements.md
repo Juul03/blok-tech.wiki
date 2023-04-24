@@ -16,5 +16,10 @@ To ensure that our feature is build in properly, the requirements are noted here
 
 ### The application could have...
 1. ...the possibility to find liked plants back at one spot in the application
+2. ...the possibility to find my uploaded plants back at one spot in the application
+
+### The application won't have...
+1. ...the possibility to remove plants of others.
+2. ...the possibility to block a person
 
 Note: The requirements are based on this project whereby the main goal is to make the upload function work. In addition, should or could haves can be done to create a broughter user experience. This doesn't mean that those functions are less important in the app as a whole, but only for this specific project in this context.
