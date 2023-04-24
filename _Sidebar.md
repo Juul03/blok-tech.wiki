@@ -9,5 +9,23 @@
 * 📝 [Requirements](https://github.com/Juul03/blok-tech/wiki/Requirements)
 * 🎨 [Interface lo-fi](https://github.com/Juul03/blok-tech/wiki/Interface-lo-fi)
 
+## Configuration
+* [Version Control](https://github.com/Juul03/blok-tech/wiki/git)
+* [Local Dev Environment](https://github.com/Juul03/blok-tech/wiki/local)
+* [Linters and Standards](https://github.com/Juul03/blok-tech/wiki/linters)
+* [Deployment](https://github.com/Juul03/blok-tech/wiki/deployment)
+
 ## Front-end client-side
 * 📈 [Progressive enhancement](https://github.com/Juul03/blok-tech/wiki/Progressive-enhancement)
+* [API's research](https://github.com/Juul03/blok-tech/wiki/api)
+* [Client-side Component](https://github.com/Juul03/blok-tech/wiki/component)
+
+## Back-end server-side
+* [Templating engine](https://github.com/Juul03/blok-tech/wiki/templating)
+* [Application structure](https://github.com/Juul03/blok-tech/wiki/structure)
+* [Database structure](https://github.com/Juul03/blok-tech/wiki/database)
+
+## Meta 
+* [Feedback](https://github.com/Juul03/blok-tech/wiki/feedback)
+* [Process](https://github.com/Juul03/blok-tech2/wiki/process)
+* [Resources](https://github.com/Juul03/blok-tech/wiki/resources)
