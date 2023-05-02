@@ -21,7 +21,7 @@
 * [Client-side Component](https://github.com/Juul03/blok-tech/wiki/component)
 
 ## Back-end server-side
-* 🍽️[Templating engine](https://github.com/Juul03/blok-tech/wiki/templating)
+* 🍽️[Templating engine](https://github.com/Juul03/blok-tech/wiki/%F0%9F%8D%BD%EF%B8%8F-Templating)
 * [Application structure](https://github.com/Juul03/blok-tech/wiki/structure)
 * [Database structure](https://github.com/Juul03/blok-tech/wiki/database)
 
