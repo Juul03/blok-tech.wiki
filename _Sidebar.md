@@ -7,7 +7,7 @@
 * ✌️ [Main interactions](https://github.com/Juul03/blok-tech/wiki/Main-interactions)
 * 💼 [Job stories](https://github.com/Juul03/blok-tech/wiki/Job-stories)
 * 📝 [Requirements](https://github.com/Juul03/blok-tech/wiki/Requirements)
-* 🎨 [Interface lo-fi](https://github.com/Juul03/blok-tech/wiki/Interface-lo-fi)
+* 🎨 [Interface](https://github.com/Juul03/blok-tech/wiki/Interface-lo-fi)
 
 ## Configuration
 * [Version Control](https://github.com/Juul03/blok-tech/wiki/git)
