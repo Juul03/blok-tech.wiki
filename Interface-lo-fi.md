@@ -13,12 +13,12 @@ To roughly know how the interface should look like, some sketches are made to vi
 ***
 
 ### Header
-<img src="https://user-images.githubusercontent.com/118166691/236622470-e41e1819-131f-4064-944b-b7e4f1cf970a.png" width="25%">
+<img src="https://user-images.githubusercontent.com/118166691/236622470-e41e1819-131f-4064-944b-b7e4f1cf970a.png" width="45%">
 
 ***
 
 ### Footer
-<img src="https://user-images.githubusercontent.com/118166691/236622467-2b11d3e8-34c7-45c1-a158-e817bc949a5b.png" width="25%">
+<img src="https://user-images.githubusercontent.com/118166691/236622467-2b11d3e8-34c7-45c1-a158-e817bc949a5b.png" width="45%">
 
 ***
 
@@ -28,7 +28,7 @@ To roughly know how the interface should look like, some sketches are made to vi
 ***
 
 ### Form
-<img src="https://user-images.githubusercontent.com/118166691/236622716-b3adc03b-af4d-4bb1-a6ce-ab3b2304bf6b.png" width="25%">
+<img src="https://user-images.githubusercontent.com/118166691/236622716-b3adc03b-af4d-4bb1-a6ce-ab3b2304bf6b.png" width="45%">
 
 ***
 
