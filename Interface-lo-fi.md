@@ -22,11 +22,6 @@ To roughly know how the interface should look like, some sketches are made to vi
 
 ***
 
-### Main 
-<img src="https://user-images.githubusercontent.com/118166691/236622467-2b11d3e8-34c7-45c1-a158-e817bc949a5b.png" width="25%">
-
-***
-
 ### Form
 <img src="https://user-images.githubusercontent.com/118166691/236622716-b3adc03b-af4d-4bb1-a6ce-ab3b2304bf6b.png" width="45%">
 
