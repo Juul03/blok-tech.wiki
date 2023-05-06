@@ -10,7 +10,7 @@
 * 🎨 [Interface](https://github.com/Juul03/blok-tech/wiki/Interface-lo-fi)
 
 ## Configuration
-* 🔄[Version Control](https://github.com/Juul03/blok-tech/wiki/git)
+* 🔄 [Version Control](https://github.com/Juul03/blok-tech/wiki/git)
 * [Local Dev Environment](https://github.com/Juul03/blok-tech/wiki/local)
 * [Linters and Standards](https://github.com/Juul03/blok-tech/wiki/linters)
 * [Deployment](https://github.com/Juul03/blok-tech/wiki/deployment)
