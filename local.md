@@ -6,6 +6,8 @@ As my code editor, I use Visual Studio Code. I have never used another code edit
 ## Themes and fonts
 The theme I have chosen is a colorfull girly theme. Coding is a little bit of a mans world, but females love little colorfull happy things, so it was essential for me to find a theme that suits those aspects. For my font, I have chosen an more rounded font, which makes the coding a little bit easier to read for me, especially with longer pieces. In addition, it also fits in with the aesthetic of the theme, which of course should not be the main reason, but which makes my designer heart happy.
 
+![set-up](https://github.com/Juul03/blok-tech/assets/118166691/34f330ac-b4c5-4150-8c5b-51b30911f673)
+
 ## Extensions
 To fit this girly happy aesthetic, vs-code pets couldn't be missing. I have got  a rubber duck named "Ducky" and a also a nameless cat. They help me through the tough times when coding gets stressful and they help to relax as well.
 
