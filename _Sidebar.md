@@ -12,7 +12,8 @@
 ## Configuration
 * 🔄 [Version Control](https://github.com/Juul03/blok-tech/wiki/git)
 * 💻 [Local Dev Environment](https://github.com/Juul03/blok-tech/wiki/local)
-* [Linters and Standards](https://github.com/Juul03/blok-tech/wiki/linters)
+* 🎊 [Linters and Standards](https://github.com/Juul03/blok-tech/wiki/linters)
+* 🖊️ [JSRules](https://github.com/Juul03/blok-tech/wiki/clean-code-rules)
 * [Deployment](https://github.com/Juul03/blok-tech/wiki/deployment)
 
 ## Front-end client-side
