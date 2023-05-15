@@ -18,7 +18,7 @@
 
 ## Front-end client-side
 * 📈 [Progressive enhancement](https://github.com/Juul03/blok-tech/wiki/Progressive-enhancement)
-* [API's research](https://github.com/Juul03/blok-tech/wiki/api)
+* 🐵 [API's research](https://github.com/Juul03/blok-tech/wiki/api)
 * [Client-side Component](https://github.com/Juul03/blok-tech/wiki/component)
 
 ## Back-end server-side
