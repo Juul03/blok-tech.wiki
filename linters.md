@@ -5,7 +5,7 @@ For my linter, I have chosen "eslint". I saw on their site that it was really ea
 
 eslint is installed as through NPM run script, which made it possible for me to add rules. I have added te following rules:
 
-``` javascript
+``` json
 "rules": {
     "no-duplicate-imports": ["warn", "always"], 
     "no-use-before-define": ["error", "always"],
