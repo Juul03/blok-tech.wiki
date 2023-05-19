@@ -1,6 +1,6 @@
 # Resources
 
-Sass installation
+## Sass installation
 [sass instalation tutorial](https://www.youtube.com/watch?v=ztEY-uber4U&t=1712s)
 
 
