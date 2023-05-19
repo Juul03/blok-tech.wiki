@@ -21,6 +21,49 @@ CSS peek is not necessarily usefull for our course, because we are not allowed t
 
 Colorize makes my life in the stylesheets a little bit easier. This extensions colors the background of a RGB/HEX-code (and any other coloring format) into that specific color. This makes it easier to see if I used the right color-code and which color I defined in my variable.
 
+<img src="https://github.com/Juul03/blok-tech/assets/118166691/c88cec30-5fc2-4c44-918d-21b0515828a3" width="25%">
+
+
+## Sass
+During this project, I learned about using Sass. I knew it existed, because one of my classmates showed me that he was using it and I thought it looked cool but never took the step to try it. When the name Sass came up during this project, it reminded me that this amazing thing existed and that I had to try it out.
+
+I think the advantages of Scss files are that they are clearer, because selectors that follow each other are nested. This makes it easy to find a child-element by looking for the parent element. Another advantage is that nesting saves the length of selectors and also offers the option of not typing the same selector ten times if you just need to have the element nested a little deeper.
+
+To compile the Scss files to css, I added a rule in my "package.json" file. I added the ``` --watch ``` command so that I do not have to run the compile script manually after each edit. Besides that, I choose to add ``` --no-source-map ``` command, because the source map is not really necessary and only takes up space. Source maps help to locate bugs or other problems from the css file to the original Scss file. With a bit of logic I can also quickly see from the css file what goes wrong in the scss file.
+
+``` json
+"scripts": {
+    "test": "We are alive, breath air",
+    "compile": "sass --watch --no-source-map static/css/styles.scss static/css/styles.css"
+  }
+```
+
+Normally, Scss files can use variables to make it easier to use one color at mulitple places, or fonts, margins, etc. When these variables are compiled to css, the variables dissappear and on all places it is used, it gets replaced by it is value. This is a disadvantage, because the color can no longer be adjusted in 1 place and when inspecting the page, it is not possible to look in the root to see which colors are used. Programs that adjust colors for certain types of blindness also have disadvantages because they can change the colors from the root at once. Therefore I choose to keep my colors and other adjusted stuff in my root in the Sccs file.
+
+```css 
+:root {
+    --base-color:#F9F1E7;
+    --brand-color:#54AE78;
+    --secundary-color:#6874E8;
+    --secundary-color-transparent:#6874E815;
+    --tertiary-color:#fff;
+
+    --standard-radius:15px;
+    --standard-radius-input:5px;
+    --standard-margin-sections:30px;
+
+}
+```
+
+## Gitignore
+To keep my github repository clean, I added some files to my ".gitignore" file. Those are the following:
+```
+# My adds
+/node_modules
+/eslintrc.json
+```
+
+
 Write about your local development set-up.
 
 * What code editor do you use and why? Tried any different editor?
