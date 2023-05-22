@@ -5,6 +5,8 @@ For bigger code changes or troubleshooting, I use branches. This ensures that my
 ## Commit messages
 I commit often so I can keep track of the slightest bit of changes. This works to my advantage, because if I make a mistake that prevents the code from merging properly, I can easily roll it back to the previous version. In addition, I can see exactly when I have changed something and therefore keep an overview. In the commit message I describe the current edit, because this is always about 1 topic, this is a short sentence that consists of keywords and is appropriate for all file changes that have been made at that time.
 
+ADD SCREENSHOT OF COMMITS
+
 ## When do I commit?
 Whenever I finished a task. It could be working on my wiki, fixing a html file, fixing css, etcetera. Even when I am not finished with the task, but my work day is over, I commit my changes so I can keep track of my progress.
 
