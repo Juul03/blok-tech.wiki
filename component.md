@@ -1,5 +1,5 @@
 # Component
-The component that is progressive enhanced is the input of the form.
+The component that is progressive enhanced is the input of the form. There are 2 input types that will be discussed: file and text.
 
 ## HTML
 In the HTML, the input type is described and matched with a label by same name and ID. This makes it possible for the user to fill in the form, eventho it is not styled at all.
@@ -7,31 +7,37 @@ In the HTML, the input type is described and matched with a label by same name a
 ```html
 <form>
     ...
-<fieldset>
-    <legend>Soil-type</legend>
-
     <div>
-    <input type="checkbox" id="regular" name="regular" checked>
-    <label for="regular">Regular</label>
+        <label for="plantpic">Choose images<span class="required">*</span></label>
+        <input type="file" name="plantpic" id="plantpic" accept="image/png, image/jpeg" required >
+        <output></output>
     </div>
 
-    <div>
-    <input type="checkbox" id="perlite" name="perlite">
-    <label for="perlite">Perlite</label>
-    </div>
+    <fieldset>
+        <legend>Soil-type</legend>
 
-    <div>
-        <input type="checkbox" id="succulent mix" name="succulent mix">
-        <label for="succulent mix">Succulent mix</label>
-    </div>
+        <div>
+            <input type="checkbox" id="regular" name="regular" checked>
+            <label for="regular">Regular</label>
+        </div>
 
-    <div>
-        <input type="checkbox" id="else" name="else">
-        <label for="else">Else</label>
-    </div>
+        <div>
+            <input type="checkbox" id="perlite" name="perlite">
+            <label for="perlite">Perlite</label>
+        </div>
 
-    <input type="text" placeholder="Which soil do you use?">
-</fieldset>
+        <div>
+            <input type="checkbox" id="succulent mix" name="succulent mix">
+            <label for="succulent mix">Succulent mix</label>
+        </div>
+
+        <div>
+            <input type="checkbox" id="else" name="else">
+            <label for="else">Else</label>
+        </div>
+
+        <input type="text" placeholder="Which soil do you use?">
+    </fieldset>
 ...
 </form>
 
@@ -39,6 +45,8 @@ In the HTML, the input type is described and matched with a label by same name a
 SCREENSHOT VAN DE HTML PAGINA
 ## CSS
 The styling adds a little bit too the user experience. It is easier to see which label belongs too which input and the different questions are further apart form eachother to guide the user through the form more easily. Besides that, the required fields are marked with a colored star, which make those fields pop.
+
+For the input field file, the button to upload an image has become bigger and has a "plus" sign in the middle that gives the user a clickable idea. Thereby makes the size of the object it easier to click on the button/ prevents miss clicks.
 
 SCREENSHOT
 ## JavaScript
