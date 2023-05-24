@@ -14,10 +14,10 @@ As you can see, I have put additional information on the houseplants and the sho
 To get a little inspiration of how the app should look like and work. I take a look at another selling platform.
 
 ### Vinted
+Vinted is a non-profit platform where private individuals can sell their second-hand clothing and accessories to other private individuals. They let users upload different pictures and other detailed information about the product, such as brand, size and price. This information can be used to categorisize clothing which makes filtering for the users easier.
+
 <img src="https://github.com/Juul03/blok-tech/assets/118166691/993c66f6-d6ba-49ac-887f-fbc439e84348" width="75%">
 Screenlane(2022). Vinted iOS app. Screenlance.com. Accesed from [Screenlance](https://screenlane.com/post/ios/vinted/)
-
-Vinted is a non-profit platform where private individuals can sell their second-hand clothing and accessories to other private individuals. They let users upload different pictures and other detailed information about the product, such as brand, size and price. This information can be used to categorisize clothing which makes filtering for the users easier.
 
 Best practices:
 * Make it possible to add different detailed information about the product
