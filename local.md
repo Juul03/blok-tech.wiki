@@ -65,4 +65,5 @@ To keep my github repository clean, I added some files to my ".gitignore" file. 
 # My adds
 /node_modules
 /eslintrc.json
+.env
 ```
