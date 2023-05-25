@@ -1,11 +1,11 @@
 # Version Control
 ## When do I use branches?
-For bigger code changes or troubleshooting, I use branches. This ensures that my current version remains intact and that I can continue working without losing my work. EXAMPLES:
+For bigger code changes or troubleshooting, I use branches. This ensures that my current version remains intact and that I can continue working without losing my work. For example when I tried to make my form work with a post request, I used a branch first to figure some things out first.
 
 ## Commit messages
 I commit often so I can keep track of the slightest bit of changes. This works to my advantage, because if I make a mistake that prevents the code from merging properly, I can easily roll it back to the previous version. In addition, I can see exactly when I have changed something and therefore keep an overview. In the commit message I describe the current edit, because this is always about 1 topic, this is a short sentence that consists of keywords and is appropriate for all file changes that have been made at that time.
 
-ADD SCREENSHOT OF COMMITS
+<img src="https://github.com/Juul03/blok-tech/assets/118166691/6a2c1be4-cae1-4d94-8cda-c15142bea7c8" width="25%">
 
 ## When do I commit?
 Whenever I finished a task. It could be working on my wiki, fixing a html file, fixing css, etcetera. Even when I am not finished with the task, but my work day is over, I commit my changes so I can keep track of my progress.
@@ -32,23 +32,4 @@ I am using a personal SSH code to connect to my github. If you ask me now, I hav
 
 An classmate also taught me that you can push and pull changes out of visual studio code immediately. This didn't work with my reposetory in the beginning, so I had to do it with the command line Git Bash. This thought me the commands pretty quickly and now I am used to it. Still using the command line for my changes!
 
-I have had some issues with merging in the beginning. I forgot to push my changes or pull them. This resulted in a situation whereby changes were made locally as well as on github in my wiki. I could compare the conflicts on github and choose which one I prefered. After that, I pushed and pulled my changes more regularly and checked if my work was up-to-date before editing it again to prefent these situations.
-
-
-
-
-Write about how you version control your application.
-
-* Do you use different branches for different features?
-* How do you write your commit messages?
-* When do you commit? 
-
-Additionally you can explain how you use GitHub.
-
-* Do you use the commandline and what commands do you typically use?
-* Do you use a GUI or the version control build into your code editor?
-
-Did you encouter any problems while setting up GitHub?
-
-* Are you using SSH or personal access token?
-* Did you have any merge conflicts or problems when merging?
+I have had some issues with merging in the beginning. I forgot to push my changes or pull them. This resulted in a situation whereby changes were made locally as well as on github in my wiki. I could compare the conflicts on github and choose which one I prefered. After that, I pushed and pulled my changes more regularly and checked if my work was up-to-date before editing it again to prevent these situations.
