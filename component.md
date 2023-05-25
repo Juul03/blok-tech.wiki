@@ -46,7 +46,36 @@ SCREENSHOT VAN DE HTML PAGINA
 ## CSS
 The styling adds a little bit too the user experience. It is easier to see which label belongs too which input and the different questions are further apart form eachother to guide the user through the form more easily. Besides that, the required fields are marked with a colored star, which make those fields pop.
 
-For the input field file, the button to upload an image has become bigger and has a "plus" sign in the middle that gives the user a clickable idea. Thereby makes the size of the object it easier to click on the button/ prevents miss clicks.
+For the input field file, the button to upload an image has become bigger and has a "plus" sign in the middle that gives the user a clickable idea. Thereby makes the size of the object it easier to click on the button/ prevents miss clicks. 
+
+For the input field range, the progressive enhancement styling takes into account 2 different browsers, Chrome and Firefox.  
+
+```css
+/* Add custom styling to range slider */
+
+/* Styling for Chrome */
+input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    background-color:var(--brand-color);
+    border-radius:50%;
+    height: 30px;
+    width: 30px;
+    
+    cursor: pointer;
+    margin-top: -10px;
+    margin-bottom: -10px;
+}
+
+/* Styling for Firefox */
+input[type=range]::-moz-range-thumb {
+    background-color:var(--brand-color);
+    border-radius:50%;
+    height: 30px;
+    width: 30px;
+
+    cursor: pointer;
+}
+```
 
 SCREENSHOT
 ## JavaScript

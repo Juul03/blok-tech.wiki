@@ -8,6 +8,8 @@ The theme I have chosen is a colorfull girly theme. Coding is a little bit of a 
 
 ![set-up](https://github.com/Juul03/blok-tech/assets/118166691/34f330ac-b4c5-4150-8c5b-51b30911f673)
 
+While using this theme for a little while, I discovered that the colors of the theme are not really helpfull for coding. The points and quotes are colored light grey and are hardly seen at the dark background. Besides that, when const's are declared and used after, the color of the const is white, which does not really indicate that it has declared properly or that is has matched a const. In the future, I will need to find another color theme that has better color using and contrast.
+
 ## Extensions
 To fit this girly happy aesthetic, vs-code pets couldn't be missing. I have got  a rubber duck named "Ducky" and a also a nameless cat. They help me through the tough times when coding gets stressful and they help to relax as well.
 
