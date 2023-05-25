@@ -6,6 +6,8 @@ To achieve a consistent and readable javascript style, I set myself some rules i
 ## Rule 1 - consistent capitalization
 By naming var, let, const, function etc. , a consistent capitalization should be used. For this project camelCase is used. Advantages of this style is that it is readable (in comparison with all caps), scannable and triggers to limit the length of the name to a valuable name.
 
+ADD EXAMPLE OF BAD AND GOOD CODE
+
 <!-- ADD A CODE SNIPPET WITH MY VARIABLES DECLARED IN CAMELCASE -->
 
 ## Rule 2 - functions should do one thing
