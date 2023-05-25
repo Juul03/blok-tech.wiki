@@ -7,14 +7,70 @@ Welcome to the jungle of web API's! MDN offers an alphabetic list, from Apes til
 ### MediaStream Image Capture API
 The first API we find in the jungle is the image capture. This beast is still wild and unknown, they are still experimenting with this API in the browser to make it work. If this API turns out to work, it would be a nice addition to my plant app. This gives the user the opportunity to open his camera directly from the form and take a photo of their plant. This is kind of also the whole point why my upload feature is elaborated on a mobile device, so we definitly need this beast and add it to my collection!
 
+_MDN.(2023). MediaStream Image Capture API. Accesed from [https://developer.mozilla.org/en-US/docs/Web/API/MediaStream_Image_Capture_API](https://developer.mozilla.org/en-US/docs/Web/API/MediaStream_Image_Capture_API)_
+
 ### Notification API
 While wandering through the jungle, suddenly the notification API popped up! For my application, it can come in handy, for example, by providing feedback on the upload form that has been submitted. In addition, the notification could play a role in further development of the application by sending the user a notification when a plant has been uploaded that meets his specific requirements.
+
+_MDN(2023). Notification API. Accesed from [https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API](https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API)_
 
 ### URL API
 I finally see the sun peaking through the jungle when suddenly an elephant changes the route! Oh no, it is the URL API! This API manipulates URL's by changing their properties, such as host and pathname. In my application, it would be nice to have a function that creates URL's from a standard format when people upload new plants. In this way, plants can be accessed on an consistent URL which is defined by a system, which prevents the application from getting a mess on all the routes.
 
+_MDN(2023) URL API. Accesed from [https://developer.mozilla.org/en-US/docs/Web/API/URL_API](https://developer.mozilla.org/en-US/docs/Web/API/URL_API)_
+
 ### Bonus API: Drag and drop
 Now that we are lost in the jungle, it could be great to be able to drag an drop myself on the map to the place I want. Wait, isn't that the drag an drop API over there? This API makes it possible to make object draggable and drag them to a droppable surface. For my application, this dragging and dropping could be a way to delete uploaded plants by dragging them into a bin. This API opens a new world to events that might be used in JS, such as drag, dragenter, dragstart and drop.
+
+MDN(2023) Drag and drop API. [https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)
+
+After my journey through the jungle, I decided to dive deeper into the Notification API. The code I used is from MDN and follows the step by step plan. I implented and customized the following code:
+```js
+//Function to ask for permission in the browser 
+Notification.requestPermission().then((result) => {
+  console.log(result);
+});
+
+//Notification itself
+const img = "/to-do-notifications/img/icon-128.png";
+const text = `HEY! Your task "${title}" is now overdue.`;'
+const notification = new Notification("To do list", { body: text, icon: img });
+```
+MDN (2023) Using the notifications API. Accesed from [https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API/Using_the_Notifications_API](https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API/Using_the_Notifications_API)
+
+To test if the API is working, I added it on my home page with a button that starts the permission request. I also changed the function to ES6 (instead of ES5).
+
+```js
+const agreeButton = document.querySelector('#agreebutton');
+const permission = () => {
+    console.log('clicked')
+
+    Notification.requestPermission().then((result) => {
+        console.log(result);
+    });
+}
+
+agreeButton.addEventListener('click', permission);
+
+const text = `Hey plantlover`;
+const notification = new Notification("Plant Parents update", { body: text});
+```
+
+When I open my app now, the following happens:
+1. Landing page (Home) has a button at the top which says "agree notification" (img1)
+2. When users click on that button, permission is asked by the browser (img2)
+3. If users agree to the notifications, the notification appears: 'Hey plant lover!'
+
+It gives a little bit of a sketchy vibe and it is feeling a little like you are hacked when the notification pops up, so we need to find a better place to use the notification API, but for now, it is working!
+### (Img1 - Agree notifications button) - (Img2 - Permission pop-up) - (Img3 - Notification appears)
+
+<img src="https://github.com/Juul03/blok-tech/assets/118166691/ee4f8458-9c2f-422f-85c0-1f58efb2945a" width="25%">
+<img src="https://github.com/Juul03/blok-tech/assets/118166691/a69e450d-6478-4c94-b30a-786d5aa2ceae" width="30%">
+<img src="https://github.com/Juul03/blok-tech/assets/118166691/00169e7a-f1d4-4375-8391-106e27f089fa" width="40%">
+
+## Third party API
+
+
 
 Write about what client or third party you researched and why you used specific API's for your feature.
 
