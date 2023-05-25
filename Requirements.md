@@ -1,4 +1,4 @@
-To ensure that our feature is build in properly, the requirements are noted here:
+The requirements are used to keep track on the progress when building the app and make sure that we are still on the right path when adding new code, functionalities, etc. The requirements have been drawn up with the user's wishes in mind.
 
 ## Technical requirements
 ### The application must...
@@ -6,8 +6,8 @@ To ensure that our feature is build in properly, the requirements are noted here
 2. ...let users add the name of the plant specie
 3. ...let users add detailed information about the plant, such as height, brightness etc.
 3. ...let users add additional information about the plant's care
-3. ...function without Javascript
-4. ...function without Javascript and CSS
+3. ...function without Javascript (Progressive enhancement)
+4. ...function without Javascript and CSS (Progressive enhancement)
 5. ...upload each plant on a visible feed for all users
 
 ### The application should have...
