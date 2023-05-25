@@ -28,9 +28,4 @@ eslint is installed as through NPM run script, which made it possible for me to 
 
 ```
 
-Write about how you implemented linters and how you researched them.
-
-* What linters did you research and why did you chose a specific linter to install into your project?
-* What formatters did you research and why did you chose a specific linter to install into your project?
-* How are your linters and formatters being used? Through NPM run script? With an extension in your code editor?
-* How did you configure the linters and what rules are you using?
+To be honest, I just used it once or twice in the beginning of the project and did not really use it much later on. But again, with a group project, this would really come in hand.
