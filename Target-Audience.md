@@ -12,3 +12,9 @@ The persona is inspired by me and my best friend. We both struggle with keeping 
 * I do not know if my plant needs to be close to the window or not.
 * I want some plants for a low light environment, but I dont know which are compatible.
 * I have not much experience with plantcare so I need a plant that suits my skill-level.
+
+Our wishes:
+* I want to know how much/ how often I should water my plant before buying one.
+* I want to know how much light/ what the best place is, for the plant I want to buy.'
+* I want to know which plants are suitable for my room when considering the ammount of light and air circulation.
+* I want to find a plant that is suitable for my skill-level.
