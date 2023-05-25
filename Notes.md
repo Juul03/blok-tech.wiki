@@ -1,0 +1,5 @@
+![WhatsApp Image 2023-05-25 at 19 09 36](https://github.com/Juul03/blok-tech/assets/118166691/3d51c64b-2cc3-4a6a-bf07-c5de02e198d0)
+![WhatsApp Image 2023-05-25 at 19 09 38 (1)](https://github.com/Juul03/blok-tech/assets/118166691/98a1005c-2171-46e6-8b28-f17f5b07864c)
+![WhatsApp Image 2023-05-25 at 19 09 38 (2)](https://github.com/Juul03/blok-tech/assets/118166691/a9ce4e47-6562-4413-b16f-baae3e6e414b)
+![WhatsApp Image 2023-05-25 at 19 09 38](https://github.com/Juul03/blok-tech/assets/118166691/a7438284-feaa-4b53-8455-3c9a4485884b)
+![WhatsApp Image 2023-05-25 at 19 09 39](https://github.com/Juul03/blok-tech/assets/118166691/1bc27b6c-2849-435b-9110-edfff0458bc0)
