@@ -27,6 +27,5 @@
 
 ## Meta 
 * 🤓 [Feedback](https://github.com/Juul03/blok-tech/wiki/feedback)
-* 🛤️ [Process](https://github.com/Juul03/blok-tech2/wiki/process)
 * 🍗 [Resources](https://github.com/Juul03/blok-tech/wiki/resources)
 * 📒 [Notes](https://github.com/Juul03/blok-tech/wiki/Notes)
