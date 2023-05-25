@@ -43,7 +43,7 @@ In the HTML, the input type is described and matched with a label by same name a
 
 ```
 The HTML page looks like this, the feature still works!
-![localhost_3300_upload](https://github.com/Juul03/blok-tech/assets/118166691/698b8c1e-dac3-417a-b0cd-b02400b7aac2)
+<img src="https://github.com/Juul03/blok-tech/assets/118166691/698b8c1e-dac3-417a-b0cd-b02400b7aac2" width="25%" max-height="100px">
 
 ## CSS
 The styling adds a little bit too the user experience. It is easier to see which label belongs too which input and the different questions are further apart form eachother to guide the user through the form more easily. Besides that, the required fields are marked with a colored star, which make those fields pop.
