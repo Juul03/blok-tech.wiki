@@ -15,7 +15,9 @@ To fit this girly happy aesthetic, vs-code pets couldn't be missing. I have got 
 
 More usefull extensions for my coding that I use are "Prettier", "GitLens", "CSS Peek" and "Colorize".
 
-Prettier is a formatter to get a consistent coding style. For me personally, I dont feel like I really nead a code formatter, because I am really precise and love my clean, consistent coding style. Nevertheless, I know it can be useful when working as a team to ensure a consistent coding style across the document. Beforehand, I have used "Beautify". This formatter is no longer in use, or are issues with. That is why I chose another formatter to install on this project.
+Prettier is a formatter to get a consistent coding style. For me personally, I dont feel like I really need a code formatter, because I am really precise and love my clean, consistent coding style. Nevertheless, I know it can be useful when working as a team to ensure a consistent coding style across the document. Beforehand, I have used "Beautify". This formatter is no longer in use, or are issues with. That is why I chose another formatter to install on this project.
+
+Also when I used prettier to format my document, it did not make it that much prettier. For example, the tabs at the beginning of the coding lines were made much smaller then they were. When writing new code lines, they did not align with the already formatted code and that was really confusing to me. I know there is probably a way to fully customize prettier in a way that aligns with my preferred coding style, but why spending so much time in figuring that out when I already own that style and working individually anyways?
 
 Gitlens is a very usefull tool to quickly see who and when codes has been changed. Especially in a group project, this will be perfect to see who changed what when problems occure. Besides that, for working on my own, it is usefull to see which codelines are pushed in which commit to restore errors later on.
 
@@ -64,13 +66,3 @@ To keep my github repository clean, I added some files to my ".gitignore" file. 
 /node_modules
 /eslintrc.json
 ```
-
-
-Write about your local development set-up.
-
-* What code editor do you use and why? Tried any different editor?
-* What themes and fonts are you using and why?
-* Do you use any specific extensions that you find handy?
-* Did you tweak your settings.json in your code editor do enable / disable features?
-* Do you have any custom dotfiles?
-* Did you change your CLI (shell), change your prompt, create aliases?
