@@ -18,14 +18,15 @@
 ## Front-end client-side
 * 📈 [Progressive enhancement](https://github.com/Juul03/blok-tech/wiki/Progressive-enhancement)
 * 🐵 [API's research](https://github.com/Juul03/blok-tech/wiki/api)
-* [Client-side Component](https://github.com/Juul03/blok-tech/wiki/component)
+* 🤝 [Client-side Component](https://github.com/Juul03/blok-tech/wiki/component)
 
 ## Back-end server-side
-* 🍽️[Templating engine](https://github.com/Juul03/blok-tech/wiki/%F0%9F%8D%BD%EF%B8%8F-Templating)
-* [Application structure](https://github.com/Juul03/blok-tech/wiki/structure)
-* [Database structure](https://github.com/Juul03/blok-tech/wiki/database)
+* 🍽️ [Templating engine](https://github.com/Juul03/blok-tech/wiki/%F0%9F%8D%BD%EF%B8%8F-Templating)
+* 🪜 [Application structure](https://github.com/Juul03/blok-tech/wiki/structure)
+* 🐍 [Database structure](https://github.com/Juul03/blok-tech/wiki/database)
 
 ## Meta 
-* [Feedback](https://github.com/Juul03/blok-tech/wiki/feedback)
-* [Process](https://github.com/Juul03/blok-tech2/wiki/process)
-* [Resources](https://github.com/Juul03/blok-tech/wiki/resources)
+* 🤓 [Feedback](https://github.com/Juul03/blok-tech/wiki/feedback)
+* 🛤️ [Process](https://github.com/Juul03/blok-tech2/wiki/process)
+* 🍗 [Resources](https://github.com/Juul03/blok-tech/wiki/resources)
+* 📒 [Notes](https://github.com/Juul03/blok-tech/wiki/Notes)
