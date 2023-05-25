@@ -22,7 +22,7 @@ _MDN(2023) URL API. Accesed from [https://developer.mozilla.org/en-US/docs/Web/A
 ### Bonus API: Drag and drop
 Now that we are lost in the jungle, it could be great to be able to drag an drop myself on the map to the place I want. Wait, isn't that the drag an drop API over there? This API makes it possible to make object draggable and drag them to a droppable surface. For my application, this dragging and dropping could be a way to delete uploaded plants by dragging them into a bin. This API opens a new world to events that might be used in JS, such as drag, dragenter, dragstart and drop.
 
-MDN(2023) Drag and drop API. [https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)
+_MDN(2023) Drag and drop API. [https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)_
 
 After my journey through the jungle, I decided to dive deeper into the Notification API. The code I used is from MDN and follows the step by step plan. I implented and customized the following code:
 ```js
