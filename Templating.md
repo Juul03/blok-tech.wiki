@@ -38,9 +38,9 @@ At first, I thought it looked very recognizable. Just html tags are used and bec
 ```
 ejs looked a little overwhelming to me at first. Then, when I got a closer look, I found it much clearer than Pug. With pug, no distinction is made with a character between the html tags and the typed content, which will be very confusion and not scannable when coding a longer or complexer file. With ejs, there is much more distinction because of the "<%>" tags used for templating. This is the reason why I choose ejs as my templating engine.
 
-Write about your templating engine.
-
-* What templating engines did you research?
-* Why did you pick a specific templating engine?
-* What are useful features of the templating engine?
-* What additional features / plugins did you configure?
+## ejs in use
+I have use ejs for multiple purposes. Those are the following:
+* Creating **views** to make dynamic pages
+* **Including** header and footer on every page
+* Using different stylesheets **if** a pagetitle is active
+* **Insert** data from the database to create dynamic pages
