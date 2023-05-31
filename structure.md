@@ -60,6 +60,9 @@ async function sendData(data) {
 ## Route structure
 To keep my code clean and readable, I sorted the routes in to two different categories: get- and postrequests. They also appear in this order in the code, above the get request, below that the post request.
 
+## Visualized flow
+![Flow](https://github.com/Juul03/blok-tech/assets/118166691/96688221-8731-410d-935f-8e39c40f9ae0)
+
 ## Future perspective
 In an ideal world there should be consistency in entering the plant types. Some users will start with a capital letter, others will not, maybe they accidentally use too many spaces or someone only uses capital letters. It would be nice to equalize the data in the future by converting it to 1 format.
 
