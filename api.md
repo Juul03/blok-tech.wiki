@@ -151,4 +151,6 @@ const fetchDataMemes= async () => {
 fetchDataMemes();
 ```
 ### The result
+When js is not enabled, there is a standard meme that is in the html as a fallback (progressive enhancement)
 <img src="https://github.com/Juul03/blok-tech/assets/118166691/2446a199-7d3e-41c3-a15f-8c91afa7d5ea" width="25%">
+
