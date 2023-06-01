@@ -87,6 +87,7 @@ The first input is the image file input. The Javascript makes it possible to hav
 The second component is the input field which appears when someone wants to fill in a custom soil. With Javascript, the input field is hidden by putting a css class on the inputfield. When the option "else" is selected, Javascript removes this class from the html element and the input field appears.
 
 <img src="https://github.com/Juul03/blok-tech/assets/118166691/56b68ce5-3d4a-48b7-9bf2-518637904bd6" width="25%">
+
 Note: In class I had heard that it was also possible to simulate this interaction with CSS, but unfortunately I did not succeed, which is why I solved it this way.
 
 <img src="https://github.com/Juul03/blok-tech/assets/118166691/cd569eca-ec72-414c-95f5-062c3bf85f6e" width="25%">
