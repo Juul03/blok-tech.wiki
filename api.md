@@ -24,7 +24,9 @@ Now that we are lost in the jungle, it could be great to be able to drag an drop
 
 _MDN(2023) Drag and drop API. [https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)_
 
+## Chosen API - Notification
 After my journey through the jungle, I decided to dive deeper into the Notification API. The code I used is from MDN and follows the step by step plan. I implented and customized the following code:
+
 ```js
 //Function to ask for permission in the browser 
 Notification.requestPermission().then((result) => {
@@ -55,7 +57,6 @@ agreeButton.addEventListener('click', permission);
 const text = `Hey plantlover`;
 const notification = new Notification("Plant Parents update", { body: text});
 ```
-
 When I open my app now, the following happens:
 1. Landing page (Home) has a button at the top which says "agree notification" (img1)
 2. When users click on that button, permission is asked by the browser (img2)
@@ -68,5 +69,86 @@ It gives a little bit of a sketchy vibe and it is feeling a little like you are 
 <img src="https://github.com/Juul03/blok-tech/assets/118166691/a69e450d-6478-4c94-b30a-786d5aa2ceae" width="30%">
 <img src="https://github.com/Juul03/blok-tech/assets/118166691/00169e7a-f1d4-4375-8391-106e27f089fa" width="40%">
 
+
+This works! Now we can implement it on the right page on the right event. The idea is to send a notification when upload of the users' plant was succesfull. The user will be redirected to the succes page, but an extra notification can not do any harm. To send this notification when the page is loaded, the "load" event is used on the succes page. The following code asks the user for permission when the page is loaded, if the permission is granted, the notification will be send: "Hey plantlover, your plant is succesfully uploaded!"
+
+```js
+window.addEventListener("load", (event) => {
+    console.log("page is fully loaded");
+
+    Notification.requestPermission().then((result) => {
+        console.log(result);
+
+        if(result == 'granted') {
+            const succesfullText = `Hey plantlover, your plant is succesfully uploaded!`;
+            const notification = new Notification("Plant Parents update", { body: succesfullText});
+        } else {
+            console.log('notification denied')
+        }
+    })
+  });
+
+```
+![image](https://github.com/Juul03/blok-tech/assets/118166691/041ca141-27d7-4e9c-bb0e-55a729bd9230)
+
+
 ## Third party API
-RESEARCH NEED TO BE ADDED + IMPLEMENTATION CODE ETC
+To start of by getting to know third party API's, I tried to add a simple quote on the home page. This quote was just one object that was accessed through the weblink with the following code: 
+
+```js
+const quoteContainer = document.querySelector('main > q');
+
+const fetchData = async () => {
+    try {
+        const response = await fetch('https://api.goprogram.ai/inspiration');
+        var data = await response.json();
+
+        let quoteOfTheHour = data.quote;
+        quoteContainer.innerHTML = quoteOfTheHour;
+  }
+    catch{
+        console.log('error')
+    }
+  }
+
+  fetchData();
+```
+
+### The result
+<img src="https://github.com/Juul03/blok-tech/assets/118166691/9e86bb35-5fc0-45b4-b80c-458c9f7f5d78" width="25%">
+
+
+Now this is working fine, I got some time left and wanted to try a more complicated API. I thought it was a great idea to generate a random meme on the 404 page to brighten everyones day eventho the page they are looking for does not exist. A little more code was requested here, because the array with the memes was nested a little deeper than the quote API. I used the Math.Random function to get a generate a random number that corresponds to a random place, thus a random meme, in the meme-array.
+
+```js
+const memeContainer = document.querySelector('main > img');
+
+const fetchDataMemes= async () => {
+    try {
+        const response = await fetch('https://api.imgflip.com/get_memes');
+        const getMemes = await response.json();
+
+        const allMemesData = getMemes.data;
+        const allMemesArray = allMemesData.memes;
+
+        const getRandomMeme = (array) => {
+            const getRandomNumber = Math.floor(Math.random() * array.length);
+
+            const randomMeme = allMemesArray[getRandomNumber];
+            return randomMeme;
+        }
+        
+        const resultOfMemeGenerator = getRandomMeme(allMemesArray);
+
+        let memeUrl = resultOfMemeGenerator.url;
+        memeContainer.src = memeUrl;      
+  }
+    catch{
+        console.log('error')
+    }
+  }
+
+fetchDataMemes();
+```
+### The result
+<img src="https://github.com/Juul03/blok-tech/assets/118166691/2446a199-7d3e-41c3-a15f-8c91afa7d5ea" width="25%">
