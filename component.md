@@ -78,8 +78,8 @@ input[type=range]::-moz-range-thumb {
     cursor: pointer;
 }
 ```
+<img src="https://github.com/Juul03/blok-tech/assets/118166691/cd569eca-ec72-414c-95f5-062c3bf85f6e" width="25%">
 
-SCREENSHOT
 ## JavaScript
 The Javascript adds two seperate additions to two different form inputs. 
 
@@ -87,6 +87,11 @@ The first input is the image file input. The Javascript makes it possible to hav
 
 The second component is the input field which appears when someone wants to fill in a custom soil. With Javascript, the input field is hidden by putting a css class on the inputfield. When the option "else" is selected, Javascript removes this class from the html element and the input field appears.
 
+<img src="https://github.com/Juul03/blok-tech/assets/118166691/56b68ce5-3d4a-48b7-9bf2-518637904bd6" width="25">
+Note: In class I had heard that it was also possible to simulate this interaction with CSS, but unfortunately I did not succeed, which is why I solved it this way.
+
+
+## Learning improvememt
 At first, I had put the css class by default on the inputfield (in the css file). This only resulted in the fact that when browser would not support Javascript or there is an error, the field will never be seen by the users. That is why I changed it to be put on the field when Javascript is in use succesfully to fully support the progressive enhancement.
 
 ### Old css - not progressive enhanced
@@ -114,6 +119,7 @@ fieldset input[type=text] {
 ```js 
 // Select whereby which option the input field should appear
 const checkboxCustomSoil= document.querySelector('#else')
+
 // Select the input field which should appear
 const inputfieldCustomSoil = document.querySelector('fieldset input[type=text]');
 
@@ -134,10 +140,3 @@ const inputFieldAppear = () => {
 // when the "else" option is clicked, the function above is executed
 checkboxCustomSoil.addEventListener('click', inputFieldAppear);
 ```
-Explain how your client-side progressive enhancement works. 
-
-* What client-side JavaScript are you using? Explain your code.
-* What features of ES6 are you using? 
-* What did you enhance with CSS?
-* What is the fallback when JavaScript is not being used?
-* How is browser support? Does the feature work in all browsers?
